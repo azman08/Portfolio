@@ -1,0 +1,37 @@
+# Azman Ali
+
+> Azman Ali is a Software Engineer, AI Engineer and App Developer, working as a Full Stack Developer (MERN stack, Next.js and React Native) from India, with 4+ years of experience building modern, responsive, scalable web applications. He is currently an Associate Software Developer and is open to new opportunities. His work spans production agri-tech platforms, real-time APIs, mobile apps and polished front-end UIs.
+
+This is the personal portfolio site of Azman Ali, a software engineer, AI engineer and app developer. It is a single-page site built with Next.js, TypeScript and Tailwind CSS, with sections for Home, About, Projects, Experience and Contact. Core skills: JavaScript, TypeScript, React.js, Next.js, Redux, Node.js, Express.js, MongoDB, Python, HTML, CSS, Sass, Tailwind CSS.
+
+## Portfolio
+
+- [Home](https://www.azman.dev/#home): Introduction, "Blending Front-End Aesthetics with Back-End Functionality."
+- [About](https://www.azman.dev/#about): Background, skills and what Azman is looking for
+- [Projects](https://www.azman.dev/#projects): Selected projects with tech stacks and live links
+- [Experience](https://www.azman.dev/#experience): Work history and education
+- [Contact](https://www.azman.dev/#contact): Contact form and email
+- [Resume (PDF)](https://www.azman.dev/azman.pdf): Downloadable CV
+
+## Projects
+
+- [Way2Foods](https://way2foods.in): Full-stack agri-commerce platform with secure role-based dashboards for Buyers, FPOs, APMCs and Admins, including vendor/product approvals, analytics, user management and real-time order tracking. Stack: Next.js, Node.js, Express.js, MongoDB, Tailwind CSS, JWT, Cloudinary, Nodemailer. Source: https://github.com/azman08/Way2Foods
+- [Karnataka Agribusiness](https://karnatakaagribusiness.com): B2B agri-tech platform connecting Vendors, Buyers and Admins through role-based dashboards, with vendor product lifecycle management, buyer inquiries, analytics tracking and secure JWT-based APIs. Stack: React.js, Node.js, Express.js, MongoDB, Tailwind CSS, JWT, Chart.js. Source: https://github.com/azman08/KarnatakaAgribusiness
+- [Quiman](https://quiman.vercel.app/): Front-end e-commerce UI with responsive layouts, product listing, category filters, animated transitions and a mobile-friendly design. Stack: React.js, Tailwind CSS, Framer Motion, Swiper, Lottie-React. Source: https://github.com/azman08/Quiman
+
+## Experience
+
+- Associate Software Developer, Anantanity IT Services Pvt Ltd (Nov 2025 – Present): Built a real-time Cricket Scoring Engine for a mobile cricket scoring app using Node.js, TypeScript, Express.js, MongoDB, Socket.io and React Native. Implemented 40+ RESTful APIs with MVC architecture, middleware validation and JWT-based role authorization, enabling ball-by-ball scoring and real-time match state sync.
+- Web Development Intern, Full Stack Developer, Way2Agribusiness India Pvt. Ltd., Bengaluru (Apr 2025 – Oct 2025): Built and deployed two production agri-tech platforms (karnatakaagribusiness.com, way2foods.in) with Next.js, Node.js, Express and MongoDB. Implemented JWT auth, role-based dashboards and REST APIs; integrated Cloudinary, Nodemailer and Chart.js; configured deployment on DigitalOcean with NGINX, PM2 and SSL.
+- Remote Freelance Full Stack Developer, Global (2022 – 2025): Delivered scalable MERN stack web applications for international clients, with responsive React and Tailwind frontends, Express/Node REST APIs and optimized MongoDB databases.
+
+## Education
+
+- B.Tech in Computer Science & Engineering, Dr. A. P. J. Abdul Kalam Technical University, Lucknow (2018 – 2022)
+
+## Contact
+
+- Email: azmanali08@gmail.com
+- GitHub: https://github.com/azman08
+- LinkedIn: https://www.linkedin.com/in/azman08/
+
