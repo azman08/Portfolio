@@ -1,65 +1,3 @@
-// import { env } from '@/env.mjs';
-
-// export const siteConfig = {
-//   title: 'Azman Ali | MERN Stack Developer',
-//   description:
-//     "Hello, I'm Azman. I am front-end developer from India. I enjoy building sites and apps. My focus is on MERN Stack.",
-//   keywords: [
-//     'Azman Ai',
-//     'Front-end developer',
-//     'India',
-//     'React.js',
-//     'Next.js',
-//     'Web development',
-//     'Front-end',
-//     'UI/UX',
-//     'Responsive design',
-//     'JavaScript',
-//     'HTML',
-//     'CSS',
-//     'Portfolio',
-//     'Projects',
-//     'Website',
-//     'Web applications',
-//     'Developer',
-//     'MERN',
-//     'Programming',
-//     'Tech enthusiast',
-//   ],
-//   url: env.SITE_URL || 'https://example.com',
-//   googleSiteVerificationId: env.GOOGLE_SITE_VERIFICATION_ID || '',
-// };
-
-// import { env } from '@/env.mjs';
-
-// export const siteConfig = {
-//   title: 'Azman Ali | Full Stack Developer',
-//   description:
-//     "Hello, I'm Azman Ali, a Full Stack Developer and Founding Engineer from India. I build web and mobile apps with Next.js, the MERN stack and React Native, and deploy them on AWS.",
-//   keywords: [
-//     'Azman Ali',
-//     'Full Stack Developer',
-//     'Founding Engineer',
-//     'India',
-//     'Gurugram',
-//     'MERN',
-//     'Next.js',
-//     'React.js',
-//     'React Native',
-//     'Node.js',
-//     'TypeScript',
-//     'MongoDB',
-//     'AWS',
-//     'eCommerce',
-//     'UI/UX',
-//     'Web development',
-//     'Portfolio',
-//     'Freelance developer',
-//   ],
-
-//   url: env.SITE_URL || 'https://www.azman.dev',
-//   googleSiteVerificationId: env.GOOGLE_SITE_VERIFICATION_ID || '',
-// };
 import { env } from '@/env.mjs';
 
 export const siteConfig = {
@@ -93,6 +31,31 @@ export const siteConfig = {
     'Programming',
     'Tech enthusiast',
   ],
-  url: env.SITE_URL || 'https://example.com',
+  url: env.SITE_URL || 'https://www.azman.dev',
+  person: {
+    name: 'Azman Ali',
+    jobTitle: 'Software Engineer, AI Engineer & App Developer',
+    image: '/images/azman-ali.jpg',
+    imageAlt:
+      'Azman Ali, Software Engineer, AI Engineer and App Developer from India',
+    locality: 'Gurugram',
+    region: 'Haryana',
+    country: 'IN',
+    sameAs: [
+      'https://www.linkedin.com/in/azman08/',
+      'https://github.com/azman08',
+    ],
+    alumniOf: 'Dr. A. P. J. Abdul Kalam Technical University',
+    knowsAbout: [
+      'MERN Stack',
+      'Next.js',
+      'React Native',
+      'Node.js',
+      'TypeScript',
+      'Backend Development',
+      'AI Engineering',
+      'LLMs',
+    ],
+  },
   googleSiteVerificationId: env.GOOGLE_SITE_VERIFICATION_ID || '',
 };

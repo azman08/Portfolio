@@ -34,4 +34,3 @@ This is the personal portfolio site of Azman Ali, a software engineer, AI engine
 - Email: azmanali08@gmail.com
 - GitHub: https://github.com/azman08
 - LinkedIn: https://www.linkedin.com/in/azman08/
-
